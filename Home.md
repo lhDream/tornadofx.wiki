@@ -2,6 +2,6 @@ Welcome to the tornadofx wiki!
 
 
 ## english
-[pair1](../pair1)
+[part1](../part1)
 ## 简体中文
-[pair1](../pair1_zh_cn)
+[part1](../part1_zh_cn)
