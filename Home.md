@@ -1,7 +1,6 @@
 Welcome to the tornadofx wiki!
 
-
 ## English
-[part1](part1)
+[menu](menu_en)
 ## 简体中文
-[part1](part1_zh_cn)
+[目录](menu_zh_cn)
